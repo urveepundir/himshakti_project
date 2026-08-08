@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const adminAPI = axios.create({
- baseURL: "https://himshakti-project-1.onrender.com/api"
+  baseURL: "https://himshakti-project-1.onrender.com/api",
 });
 
 // Add JWT automatically
